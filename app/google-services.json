@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719005821502",
+    "project_id": "scanningapp-d0d12",
+    "storage_bucket": "scanningapp-d0d12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719005821502:android:6d788a40c663416fd03f6f",
+        "android_client_info": {
+          "package_name": "com.example.scanningapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfu5Te0Vzwkf7-vcdlK92_36rckvdv_3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

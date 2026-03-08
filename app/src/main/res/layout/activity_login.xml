@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:padding="31dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello,"
+            android:textColor="#FFFFFF"
+            android:textSize="31sp"
+            android:textStyle="bold"
+            android:layout_marginTop="47dp"/>
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Log In!"
+            android:textColor="#FFFFFF"
+            android:textSize="33sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="49dp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="57dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Email"
+            android:textColorHint="#99FFFFFF"
+            android:textColor="#FFFFFF"
+            android:paddingLeft="17dp"
+            android:paddingRight="15dp"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="17dp"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Password"
+            android:textColorHint="#99FFFFFF"
+            android:textColor="#FFFFFF"
+            android:paddingLeft="16dp"
+            android:inputType="textPassword"
+            android:layout_marginBottom="7dp"/>
+
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:textColor="#99FFFFFF"
+            android:textSize="13sp"
+            android:layout_gravity="right"
+            android:layout_marginBottom="31dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSignIn"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_button_primary"
+            android:text="LOG IN"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="33dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Don't have an account? "
+                android:textColor="#99FFFFFF"/>
+
+            <TextView
+                android:id="@+id/tvSignUp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign Up"
+                android:textColor="#FFE91E63"
+                android:textStyle="bold"
+                android:padding="7dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

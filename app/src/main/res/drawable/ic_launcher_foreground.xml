@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Ripples (Surrealist 1990s style) -->
+    <path
+        android:pathData="M54,54m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Realistic Eye Shape (Almond) -->
+    <path
+        android:fillColor="#000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M24,54c0,0 15,-18 30,-18s30,18 30,18s-15,18 -30,18s-30,-18 -30,-18z" />
+
+    <!-- Iris with Ripples -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,54m-11,0a11,14 0,1 1,22 0a11,14 0,1 1,-22 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+
+    <!-- Pupil -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,54m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+        
+    <!-- Lens Reflection for Realism -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50a2,2 0,1 0,4 0a2,2 0,1 0,-4 0" />
+
+    <!-- Distorted Scanning Beam -->
+    <path
+        android:pathData="M10,54 Q54,30 98,54"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+
+</vector>
